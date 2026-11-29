@@ -91,6 +91,19 @@
       /* Permet de cliquer sur les liens */
   }
 
+  #mobile-logo {
+      width: auto;
+      height: clamp(3rem, 4vw, 4rem);
+  }
+
+  #mobile-logo-container {
+    height: 50%;
+    padding: 2rem;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+  }
+
   /* ======== ANIMATION ======== */
   .slide-enter {
       animation: slide-in 0.3s ease-in-out;
