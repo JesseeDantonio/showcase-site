@@ -91,17 +91,12 @@
       /* Permet de cliquer sur les liens */
   }
 
-  #mobile-logo {
-      width: auto;
-      height: clamp(3rem, 4vw, 4rem);
-  }
-
   #mobile-logo-container {
-    height: 50%;
-    padding: 2rem;
-    display: flex;
-    justify-content: flex-end;
-    flex-direction: column;
+      height: 50%;
+      padding: 2rem;
+      display: flex;
+      justify-content: flex-end;
+      flex-direction: column;
   }
 
   /* ======== ANIMATION ======== */
@@ -158,5 +153,17 @@
 
       to {
           opacity: 0;
+      }
+  }
+
+  @media (max-width: v.$breakpoint-tablet) {
+      #mobile-logo {
+          height: clamp(4rem, 4vw, 4rem);
+      }
+  }
+
+  @media (max-width: v.$breakpoint-mobile) {
+      #mobile-logo {
+          height: clamp(3rem, 4vw, 4rem);
       }
   }
