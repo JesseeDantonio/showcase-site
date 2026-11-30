@@ -15,6 +15,6 @@ import { map } from 'rxjs';
 export class HeaderComponent {
   private breakpointObserver = inject(BreakpointObserver);
   isCompact$ = this.breakpointObserver
-    .observe('((max-width: 900px)')
+    .observe('(max-width: 900px)')
     .pipe(map(result => result.matches));
 }
