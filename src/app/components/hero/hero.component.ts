@@ -15,6 +15,6 @@ export class HeroComponent {
   private breakpointObserver = inject(BreakpointObserver);
 
   isCompact$ = this.breakpointObserver
-    .observe('((max-width: 600px) or (max-width: 1300px)')
+    .observe('(max-width: 600px) or (max-width: 1300px)')
     .pipe(map(result => result.matches));
 }
