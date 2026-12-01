@@ -12,8 +12,13 @@
 <nav animate.enter="slide-enter" animate.leave="slide-leave" class="mobile-menu">
     <button class="close-btn" (click)="closeMenu()">✖</button>
     <ul>
-        <li><a routerLink="/" (click)="closeMenu()">Accueil</a></li>
-        <li><a routerLink="/contact" (click)="closeMenu()">Contact</a></li>
+        @if (pageService.isHomePage()) {
+            <li><a [routerLink]="[]" fragment="approach" (click)="closeMenu()">Approche</a></li>
+            <li><a [routerLink]="[]" fragment="expertise" (click)="closeMenu()">Expertises</a></li>
+            <li><a [routerLink]="['/contact']" (click)="closeMenu()">Contact</a></li>
+        } @else {
+            <li><a [routerLink]="['/']" (click)="closeMenu()">Accueil</a></li>
+        }
     </ul>
 
     <div id="mobile-logo-container">

@@ -1,5 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { PageService } from '../../features/PageService';
+
+
 @Component({
   imports: [RouterLink],
   selector: 'burger-component',
@@ -9,6 +12,7 @@ import { RouterLink } from '@angular/router';
 export class BurgerComponent {
   
   private isOpen = false;
+  protected readonly pageService = inject(PageService);
 
   toggleMenu() {
     this.isOpen = !this.isOpen;
