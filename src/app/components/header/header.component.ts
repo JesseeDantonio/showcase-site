@@ -7,7 +7,7 @@ import { BreakpointObserver } from '@angular/cdk/layout';
 import { map } from 'rxjs';
 
 @Component({
-  imports: [LucideMoveUpRight, RouterLink, BurgerComponent, AsyncPipe],
+  imports: [LucideMoveUpRight, RouterLink, BurgerComponent, AsyncPipe, RouterLink],
   selector: 'header-component',
   styleUrl: './header.component.scss',
   templateUrl: './header.component.html',
