@@ -11,15 +11,17 @@
 
 <nav animate.enter="slide-enter" animate.leave="slide-leave" class="mobile-menu">
     <button class="close-btn" (click)="closeMenu()">✖</button>
-    <ul>
-        @if (pageService.isHomePage()) {
-            <li><a [routerLink]="[]" fragment="approach" (click)="closeMenu()">Approche</a></li>
-            <li><a [routerLink]="[]" fragment="expertise" (click)="closeMenu()">Expertises</a></li>
-            <li><a [routerLink]="['/contact']" (click)="closeMenu()">Contact</a></li>
-        } @else {
-            <li><a [routerLink]="['/']" (click)="closeMenu()">Accueil</a></li>
-        }
-    </ul>
+    <div id="mobile-menu-links">
+        <ul>
+            @if (pageService.isHomePage()) {
+                <li><a [routerLink]="[]" fragment="approach" (click)="closeMenu()">Approche</a></li>
+                <li><a [routerLink]="[]" fragment="expertise" (click)="closeMenu()">Expertises</a></li>
+                <li><a [routerLink]="['/contact']" (click)="closeMenu()">Contact</a></li>
+            } @else {
+                <li><a [routerLink]="['/']" (click)="closeMenu()">Accueil</a></li>
+            }
+        </ul>
+    </div>
 
     <div id="mobile-logo-container">
         <img id="mobile-logo" src="images/logo-fond-sombre.svg" alt="Nostanode Logo" />
