@@ -76,7 +76,6 @@
       list-style: none;
       padding: 0;
       color: white;
-      min-height: 30%;
   }
 
   .mobile-menu li {
@@ -98,6 +97,10 @@
       display: flex;
       justify-content: flex-end;
       flex-direction: column;
+  }
+
+  #mobile-menu-links {
+    height: 30%;
   }
 
   /* ======== ANIMATION ======== */
