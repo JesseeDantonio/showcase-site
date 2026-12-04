@@ -35,8 +35,11 @@
 .approach-hero-item {
     display: flex;
     align-items: flex-start;
-    gap: 1rem;
     margin-bottom: 1.5rem;
+}
+
+.approach-hero-item:last-child {
+    margin-bottom: 0;
 }
 
 #approach-hero-list {
