@@ -53,6 +53,7 @@ a:link, a:visited, a:hover, a:focus, a:active {
   height: 3px;                /* Définit l'épaisseur de la ligne */  /* Couleur de la ligne (gris clair) */         
   width: 100%;  
   margin: 0;
+  background-color: v.$line-color;
 }
 
 .uppercase {
