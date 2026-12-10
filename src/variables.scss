@@ -1,4 +1,9 @@
 $primary-color: #0c294b;
 $secondary-color: #3ab3ab;
+$line-color: #e2eaea;
 $breakpoint-mobile: 600px;
 $breakpoint-tablet: 1300px;
+$breakpoint-desktop: 1700px;
+$font-size-description: clamp(1.1rem, 1rem + 0.7vw, 1.5rem);
+$font-size-eyebrow: clamp(0.8rem, 0.75rem + 0.2vw, 1rem);
+$font-size-intro: clamp(2.5rem, 2rem + 1.5vw, 3.5rem);
